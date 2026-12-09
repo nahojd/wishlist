@@ -44,7 +44,7 @@ export const LoginPage = () => {
 			<h1>Välkommen till nya Önskelistemaskinen!</h1>
 		</article>
 
-		<Alert type="info"><>Av tekniska skäl är alla lösenord nollställda. För att logga in behöver du först använda <NavLink to="/forgotpassword">glömt lösenord</NavLink> för att sätta ett nytt lösenord.</></Alert>
+		{/* <Alert type="info"><>Av tekniska skäl är alla lösenord nollställda. För att logga in behöver du först använda <NavLink to="/forgotpassword">glömt lösenord</NavLink> för att sätta ett nytt lösenord.</></Alert> */}
 
 		<article>
 			<header>Logga in</header>
